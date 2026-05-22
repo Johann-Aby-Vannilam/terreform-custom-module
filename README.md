@@ -1,0 +1,1 @@
+This is readme for terraform infra - vpc, subnet, igw
